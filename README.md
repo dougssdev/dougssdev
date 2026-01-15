@@ -56,13 +56,6 @@ Aplicação fullstack para gerenciamento de tarefas. Backend em Java com Spring 
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-![Douglas's GitHub stats](https://github-readme-stats.vercel.app/api?username=dougssdev&show_icons=true&theme=github_dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dougssdev&layout=compact&theme=github_dark)
-
----
-
 ## 📫 Contato
 
 📧 **E-mail:** douglassabinosilva@hotmail.com  
