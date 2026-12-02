@@ -48,19 +48,10 @@ Aplicação fullstack para gerenciamento de tarefas. Backend em Java com Spring 
 
 ---
 
-## 🚀 O que estou estudando atualmente
-
-- Testes automatizados com JUnit 5 e Mockito  
-- Integração contínua (CI/CD) com GitHub Actions  
-- Padrões de projeto e arquitetura limpa  
-
----
-
 ## 📫 Contato
 
 📧 **E-mail:** douglassabinosilva@hotmail.com  
 💼 **LinkedIn:** [linkedin.com/in/dougssdev](https://linkedin.com/in/dougssdev)  
-🐙 **GitHub:** [github.com/dougssdev](https://github.com/dougssdev)
 
 ---
 
