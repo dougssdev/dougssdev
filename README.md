@@ -1,57 +1,53 @@
-# 👋 Olá, eu sou Douglas Sabino
+# Douglas Sabino | Desenvolvedor Full Stack
 
-Sou desenvolvedor backend focado em **Java e Spring Boot**, com experiência no desenvolvimento de APIs REST, integração com bancos de dados relacionais e aplicação de boas práticas de arquitetura e testes automatizados.
-
-Busco constantemente aprimorar minhas habilidades em **engenharia de software**, **testes**, **segurança** e **integração contínua**, sempre com foco em código limpo, escalável e bem documentado.
+Desenvolvedor Full Stack com foco em **Java, Spring Boot, PHP, Laravel, Angular e ReactJS**, atuando na criação de APIs REST, aplicações web completas e integração com bancos de dados relacionais. Comprometido com arquitetura limpa, testes automatizados, segurança e CI/CD.
 
 ---
 
-## 🧠 Áreas de Interesse
+## Áreas de Interesse
 
-- Desenvolvimento Backend (Java / Spring Boot)
+- Desenvolvimento Full Stack (Java / Spring Boot • PHP / Laravel • Angular • ReactJS)
 - Arquitetura de Software e Boas Práticas (SOLID, Clean Code)
-- Testes automatizados (JUnit 5, Mockito)
-- CI/CD e DevOps (Docker, GitHub Actions)
+- Testes Automatizados (JUnit 5, Mockito) e CI/CD (Docker, GitHub Actions)
 
 ---
 
-## 🧩 Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
-**Linguagens:**  
-Java • JavaScript • SQL
+**Linguagens**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Frameworks e bibliotecas:**  
-Spring Boot • Spring Security • JPA / Hibernate • ReactJS
+**Frameworks e Bibliotecas**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/ReactJS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**Banco de Dados:**  
-MySQL • PostgreSQL
-
-**Infraestrutura e DevOps:**  
-Docker • Swagger • Git • GitHub Actions
-
-**Testes:**  
-JUnit 5 • Mockito
-
----
-
-## 📂 Projetos em Destaque
-
-🔹 **[Sistema de Vendas](https://github.com/dougssdev/King-of-Lanches-API)**  
-Aplicação backend com CRUD completo de produtos e pedidos, integrando MySQL e documentação interativa via Swagger.  
-> Tecnologias: Java, Spring Boot, JPA, MySQL, Swagger
-
----
-
-🔹 **[Gestão de Tarefas (Fullstack)](https://github.com/dougssdev/Tasks2Do)**  
-Aplicação fullstack para gerenciamento de tarefas. Backend em Java com Spring Boot e frontend em ReactJS.  
-> Tecnologias: Java, Spring Boot, ReactJS, MySQL, Docker
+**Bancos de Dados e Ferramentas**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A64B?style=for-the-badge)
 
 ---
 
-## 📫 Contato
+## Projetos em Destaque
 
-📧 **E-mail:** douglassabinosilva@hotmail.com  
-💼 **LinkedIn:** [linkedin.com/in/dougssdev](https://linkedin.com/in/dougssdev)  
+- **[Sistema de Vendas](https://github.com/dougssdev/King-of-Lanches-API):** API REST com CRUD de produtos e pedidos, MySQL e documentação Swagger (*Java, Spring Boot, JPA, MySQL, Swagger*).
+- **[Gestão de Tarefas (Fullstack)](https://github.com/dougssdev/Tasks2Do):** Aplicação fullstack de gerenciamento de tarefas com backend em Spring Boot e frontend em ReactJS (*Java, Spring Boot, ReactJS, MySQL, Docker*).
 
 ---
 
+## Contato
+
+- **E-mail:** douglassabinosilva@hotmail.com
+- **LinkedIn:** [linkedin.com/in/dougssdev](https://linkedin.com/in/dougssdev)
