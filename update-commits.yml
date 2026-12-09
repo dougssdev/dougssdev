@@ -1,0 +1,75 @@
+name: Update Recent Commits
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch recent commits and update README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: dougssdev
+        run: |
+          node -e '
+          const fs = require("fs");
+
+          async function run() {
+            const res = await fetch(`https://api.github.com/users/${process.env.USERNAME}/events/public?per_page=50`, {
+              headers: {
+                "Authorization": `Bearer ${process.env.GH_TOKEN}`,
+                "User-Agent": process.env.USERNAME
+              }
+            });
+            const events = await res.json();
+            const commits = [];
+
+            for (const ev of events) {
+              if (ev.type === "PushEvent" && Array.isArray(ev.payload?.commits)) {
+                for (const c of ev.payload.commits.slice().reverse()) {
+                  const msg = (c.message || "").split("\n")[0].trim();
+                  const shortSha = (c.sha || "").slice(0, 7);
+                  const repo = ev.repo?.name || "";
+                  const url = `https://github.com/${repo}/commit/${c.sha}`;
+                  if (msg && shortSha && repo) {
+                    commits.push(`- [\`${shortSha}\`](${url}) ${msg} — *${repo}*`);
+                  }
+                }
+              }
+            }
+
+            const top = commits.slice(0, 6);
+            const block = top.length
+              ? top.join("\n")
+              : "_Nenhum commit público recente encontrado._";
+
+            const readmePath = "README.md";
+            const readme = fs.readFileSync(readmePath, "utf8");
+            const updated = readme.replace(
+              /<!-- RECENT_COMMITS:START -->[\s\S]*?<!-- RECENT_COMMITS:END -->/,
+              `<!-- RECENT_COMMITS:START -->\n${block}\n<!-- RECENT_COMMITS:END -->`
+            );
+
+            fs.writeFileSync(readmePath, updated, "utf8");
+          }
+
+          run().catch((err) => {
+            console.error(err);
+            process.exit(1);
+          });
+          '
+
+      - name: Commit changes if README changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git add README.md && git commit -m "chore: update recent commits" && git push)
+          
